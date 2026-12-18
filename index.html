@@ -1,0 +1,214 @@
+delete
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#211a38">
+  <title>Hanane's Creative Space</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="#home" class="logo">Hanane<span>.</span></a>
+
+    <div class="links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#planner">Planner</a>
+      <a href="#focus">Focus</a>
+      <a href="#inspiration">Inspiration</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="nav-actions">
+      <button id="themeBtn" class="theme-btn">☀️ Light</button>
+      <button id="menuBtn" class="menu-btn" aria-label="Open menu">☰</button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HOME -->
+    <header id="home" class="hero">
+      <div class="hero-content">
+        <p class="welcome-text">✦ WELCOME TO MY CREATIVE WORLD ✦</p>
+
+        <h1>Hello, I'm <span>Hanane!</span></h1>
+
+        <h2>
+          Engineer. <span>Dreamer.</span> Creator.
+        </h2>
+
+        <p class="hero-description">
+          I'm an Engineer in Telecommunications & Electronics.
+          I love creativity, technology, learning and discovering
+          new possibilities.
+        </p>
+
+        <p class="hero-extra">
+          A little space for big dreams, beautiful goals
+          and endless inspiration. ♡
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#planner" class="main-btn">Explore My Space ✨</a>
+          <a href="#contact" class="outline-btn">Contact Me 💌</a>
+        </div>
+
+        <div class="hero-tags">
+          <span>♡ Creativity</span>
+          <span>✦ Productivity</span>
+          <span>☁ Inspiration</span>
+        </div>
+      </div>
+
+      <div class="hero-decoration">
+        <div class="floating-card card-one">
+          ✨ Dream Big
+        </div>
+        <div class="hero-circle">
+          <span>H</span>
+          <small>BE YOURSELF ♡</small>
+        </div>
+        <div class="floating-card card-two">
+          🌸 Stay Inspired
+        </div>
+      </div>
+
+      <div class="scroll-down">SCROLL TO EXPLORE ↓</div>
+    </header>
+
+    <!-- PLANNER -->
+    <section id="planner" class="section">
+      <p class="section-tag">ORGANIZE YOUR DAY</p>
+      <h2>📝 Daily Planner</h2>
+      <p class="section-description">
+        Small steps make big changes.
+      </p>
+
+      <div class="planner-box">
+        <div class="task-input">
+          <input
+            type="text"
+            id="taskInput"
+            placeholder="Write a new task..."
+            maxlength="100"
+          >
+          <button id="addTaskBtn">+ Add</button>
+        </div>
+
+        <div class="task-info">
+          <span id="taskCount">0 tasks</span>
+          <span id="completedCount">0 completed</span>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <p id="emptyMessage">Your day is waiting for you! 🌷</p>
+      </div>
+    </section>
+
+    <!-- FOCUS -->
+    <section id="focus" class="section">
+      <p class="section-tag">TIME TO CONCENTRATE</p>
+      <h2>⏳ Focus Room</h2>
+      <p class="section-description">
+        Take a deep breath and focus on one thing.
+      </p>
+
+      <div class="timer-box">
+        <div class="timer-icon">✦</div>
+        <div id="timerDisplay">25:00</div>
+        <p id="timerStatus">Ready to focus?</p>
+
+        <div class="timer-buttons">
+          <button id="startTimer">▶ Start</button>
+          <button id="pauseTimer">Ⅱ Pause</button>
+          <button id="resetTimer">↻ Reset</button>
+        </div>
+
+        <p class="timer-note">
+          25 minutes of focus time 🌸
+        </p>
+      </div>
+    </section>
+
+    <!-- INSPIRATION -->
+    <section id="inspiration" class="section">
+      <p class="section-tag">A LITTLE POSITIVITY</p>
+      <h2>✨ Daily Inspiration</h2>
+      <p class="section-description">
+        A beautiful thought can change your day.
+      </p>
+
+      <div class="quote-box">
+        <div class="quote-icon">“</div>
+
+        <p id="quoteText">
+          Believe in yourself and all that you are.
+        </p>
+
+        <p id="quoteAuthor">— Daily Reminder</p>
+
+        <button id="newQuoteBtn">
+          New Inspiration ✨
+        </button>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <p class="section-tag">LET'S CONNECT</p>
+      <h2>💌 Contact Me</h2>
+
+      <p class="section-description">
+        Have a question or an idea?
+        I'd love to hear from you!
+      </p>
+
+      <form id="contactForm" class="contact-form">
+        <label for="name">Your Name</label>
+        <input
+          type="text"
+          id="name"
+          placeholder="Enter your name..."
+          required
+        >
+
+        <label for="email">Your Email</label>
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter your email..."
+          required
+        >
+
+        <label for="message">Your Message</label>
+        <textarea
+          id="message"
+          placeholder="Write your message..."
+          rows="5"
+          required
+        ></textarea>
+
+        <button type="submit">Send Message ✉</button>
+      </form>
+
+      <p id="formMessage" role="status"></p>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <h3>Hanane's Creative Space 🌸</h3>
+    <p>Plan your day. Focus on your dreams. Keep growing.</p>
+    <p>Made with ♡ by Hanane | © 2026</p>
+  </footer>
+
+</body>
+</html>
